@@ -1,0 +1,147 @@
+
+body {
+    font-family: "Baloo Bhaijaan 2", sans-serif !important;
+    font-size: 20px !important;
+    padding-top: 86px;
+    height: 8000px;
+}
+.container-fluid-span-1 {
+    height: 50px;
+}
+.container-fluid-img-1 {
+    width: 70px;
+    height: 70px;
+}
+.carousel-indicators-img {
+    height: 643px;
+}
+.text-pink {
+    color: palevioletred !important;
+}
+.bg-pink {
+    background-color: palevioletred !important;
+}
+.btn-outline-pink {
+    border:1px solid
+    palevioletred !important;
+}
+.hover-pink:hover {
+    background-color: palevioletred !important;
+    color: white !important;
+}
+.hover2-pink:hover {
+    background-color: rgba(206, 59, 108, 0.893) !important;
+    color: white !important;
+}
+.border-pink {
+    border-bottom: 3px solid palevioletred !important;
+}
+.bg-body-tertiary-dark {
+background-color: #d6d8db; 
+}
+/* in coolapsed */
+.accordion-button:focus {
+    box-shadow: none !important;
+}
+/* in coolapsed */
+.accordion-button:not(.collapsed) {
+    color: palevioletred !important;
+}
+/* serch in heading */
+.btn-search:focus {
+    box-shadow: 0px 0px 10px 1px palevioletred !important;
+    border: none;
+}
+/* foooooooooooooooooorm */
+.form-control:focus {
+    box-shadow: 0px 0px 5px 0.5px palevioletred !important;
+    border: none;
+}
+.img-1 {
+    width: 100%;
+    height: 400px;
+    background: white url(../images/pngtree-make-up-is-written-on-a-pink-background-picture-image_12939077.jpg) fixed no-repeat center !important;
+    background-size: cover !important;
+}
+.img-2 {
+    width: 100%;
+    height: 400px;
+    background: white url(../images/pngtree-make-up-is-written-on-a-pink-background-picture-image_12939077.jpg) fixed no-repeat center !important;
+    background-size: cover !important;
+}
+.special-image {
+    background: white url(../images/pngtree-make-up-is-written-on-a-pink-background-picture-image_12939077.jpg) scroll no-repeat center !important;
+    background-size: cover !important;
+    clip-path: polygon(0% 0% , 10% 0% , 100% 0% , 100% 100% , 20% 100%);
+    transition: 0.5s;
+    width: 100% !important;
+    height: 300px !important;
+}
+@media (max-width: 768px) {
+    .special-image {
+        clip-path: none !important;
+        width: 100%;
+        height: auto;
+    }
+}
+.special-image2 , .special-image4 {
+    clip-path: polygon(0% 0% , 10% 0% , 100% 0% , 90% 100% , 0% 100%);
+}
+.special-image:hover {
+    transform: scale(1.05);
+    transition: 0.5s;
+}
+.custom-card::after {
+    position: absolute !important;
+
+    content: "" !important;
+
+    width: 0 !important;
+    height: 0 !important;
+
+    top: 0 !important;
+    bottom: 0 !important;
+
+    opacity: 0;
+    z-index: 1;
+    background-color: palevioletred !important;
+    visibility: hidden !important;
+    transition: 0.5s !important;
+}
+.custom-card::before {
+    position: absolute !important;
+
+    content: "" !important;
+
+    width: 0 !important;
+    height: 0 !important;
+
+    bottom: 0;
+    right: 0;
+
+    opacity: 0;
+    z-index: 2;
+    background-color: #d87093 !important;
+    visibility: hidden !important;
+    transition: 1s !important;
+    border-radius: 8px;
+}
+.custom-card:hover::after , .custom-card:hover::before{
+    width: 100% !important;
+    height: 100% !important;
+    opacity: 0.2 !important;
+    transition: 1s !important;
+    visibility: visible !important;
+    pointer-events: none !important;
+}
+.card-scale:hover {
+    transform: scale(0.9);
+    transition: 0.5s ;
+}
+/* //////// */
+
+.card-2:hover {
+    transform: scale(1.03) !important;
+    transition: 0.5s;
+}
+

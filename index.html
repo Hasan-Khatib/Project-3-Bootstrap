@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Bootstrap</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400..800&family=Beiruti:wght@200..900&family=Lemonada:wght@300..700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+  <main>
+    <div class="d-flex flex-column position-fixed top-50 end-0 translate-middle-y me-2 gap-3 social-icons opacity-75" style="z-index: 5;">
+            <a href="#" class="text-pink"><i class="fab fa-facebook-square fa-2x "></i></a>
+            <a href="#" class="text-pink"><i class="fab fa-twitter-square  fa-2x"></i></a>
+            <a href="#" class="text-pink"><i class="fab fa-whatsapp-square  fa-2x"></i></a>
+            <a href="#" class="text-pink"><i class="fab fa-instagram-square  fa-2x"></i></a>
+            <a href="#" class="text-pink"><i class="fab fa-linkedin  fa-2x"></i></a>
+    </div>
+  </main>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+  <div class="container-fluid">
+    <img class="me-3 ms-3 container-fluid-img-1" src="images/pngtree-makeup-rgb-color-icon-icon-skin-face-vector-png-image_39194560.png" alt="Shoes">
+    <a class="navbar-brand fs-1 text-pink opacity-75 fw-semibold" href="#">ROJ Store</a>
+    <span class="border border-end border-secondary me-2 container-fluid-span-1"></span>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About Us</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Menu
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About Us</a>
+          <!-- <a class="nav-link disabled" aria-disabled="true">Contact</a> -->
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="btn-search form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn bg-pink text-light opacity-75 me-2 hover2-pink" type="submit">Search</button>
+        <button class="btn btn-outline-pink opacity-75 me-3 hover2-pink" type="submit">Login</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/pngtree-make-up-is-written-on-a-pink-background-picture-image_12939077.jpg" class="d-block w-100 carousel-indicators-img object-fit-cove" alt="...">
+      <div class="carousel-caption d-md-block bg-dark m-auto opacity-50 rounded">
+        <h5 class="text-warning fs-3">Canvas shoes</h5>
+        <p>Genuine, guaranteed natural canvas shoes.</p>
+        <button type="button" class="btn btn-outline-warning">Call Us</button>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/pngtree-trendy-cosmetic-collection-vibrant-makeup-on-a-pink-background-with-delicious-image_13796407.png" class="d-block w-100 carousel-indicators-img object-fit-cover" alt="...">
+      <div class="carousel-caption d-md-block bg-dark m-auto opacity-50 rounded">
+        <h5 class="text-warning fs-3">Second slide label</h5>
+        <p>Some representative placeholder content for the second slide.</p>
+        <button type="button" class="btn btn-outline-warning">Call Us</button>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/pngtree-a-pink-makeup-item-with-write-make-up-on-it-picture-image_12957536.jpg" class="d-block w-100 carousel-indicators-img object-fit-cove" alt="...">
+      <div class="carousel-caption d-md-block bg-dark m-auto opacity-50 rounded">
+        <h5 class="text-warning fs-3">Third slide label</h5>
+        <p>Some representative placeholder content for the third slide.</p>
+        <button type="button" class="btn btn-outline-warning">Call Us</button>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<section class="container-fluid bg-body-tertiary w-100 ">
+  <div>
+    <h3 class="text-pink pt-3">Welcome</h3>
+    <p class="text-dark">Our shoe store offers the latest trendy designs with high quality to suit all tastes. Discover comfort and style in every step with our diverse collection for men and women.</p>
+    <button type="button" class="btn bg-pink hover2-pink text-white mb-3">Large button</button>
+
+  </div>
+</section>
+
+<hr>
+
+  <div class="container-fluid bg-body-tertiary-dark d-flex justify-content-center align-items-center rounded" style="height: 150px;">
+    <h1 class="opacity-75">The Most Famous Dishes In Our Store</h1>
+  </div>
+  <br>
+
+  <div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button bg-body-tertiary fs-4 border-bottom opacity-75" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        Red lipstick
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the first item’s accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed bg-body-tertiary fs-4 border-bottom opacity-75" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        Nail polish
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed bg-body-tertiary fs-4 border-bottom opacity-75" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        Eyelashes
+
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>  
+</div>
+<hr>
+
+<!-- ///////////////////////////////////////// down accrordion -->
+ <!-- //////////////////////////////////////////////////     1      -->
+  <div class="d-flex justify-content-center align-items-center bg-body-tertiary-dark rounded" style="height: 100px;">
+    <h1 class="opacity-75">Search for a product in Damascus</h1>
+  </div>
+  <div class="container-fluid bg-body-tertiary" style="height: 300px;">
+    <span class="d-inline-block pt-4 opacity-75 fs-2 me-2">Enter the product name</span><span class="text-pink fs-3"> Enter Here</span><br>
+
+
+<div class="mb-3">
+
+  <textarea class="form-control mt-4" id="exampleFormControlTextarea1" style="height: 125px;" placeholder="Order Now..." rows="3"></textarea>
+</div>
+
+      <!-- Button to Open the Modal -->
+<button type="button" class="btn bg-pink text-white hover2-pink" data-bs-toggle="modal" data-bs-target="#myModal">
+  Order now
+</button>
+
+<!-- The Modal -->
+<div class="modal fade" id="myModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <!-- Modal Header -->
+      <div class="modal-header">
+        <h4 class="modal-title">Not currently available</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Modal body -->
+      <div class="modal-body">
+        The server is in maintenance status
+      </div>
+
+      <!-- Modal footer -->
+      <div class="modal-footer">
+        <button type="button" class="btn bg-pink hover2-pink text-white" data-bs-dismiss="modal">OK</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+  </div>
+  <!-- ///////////////////////////////////////////////     2      -->
+
+    <div class="d-flex justify-content-center align-items-center bg-body-tertiary-dark rounded" style="height: 100px;">
+    <h1 class="opacity-75">Search for a product in Aleppo</h1>
+  </div>
+  <div class="container-fluid bg-body-tertiary" style="height: 300px;">
+    <span class="d-inline-block pt-4 opacity-75 fs-2 me-2">Enter the product name</span><span class="text-pink fs-3"> Enter Here</span><br>
+
+
+<div class="mb-3">
+
+  <textarea class="form-control mt-4" id="exampleFormControlTextarea1" style="height: 125px;" placeholder="Order Now..." rows="3"></textarea>
+</div>
+
+      <!-- Button to Open the Modal -->
+<button type="button" class="btn bg-pink text-white hover2-pink" data-bs-toggle="modal" data-bs-target="#myModal">
+  Order now
+</button>
+
+<!-- The Modal -->
+<div class="modal fade" id="myModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <!-- Modal Header -->
+      <div class="modal-header">
+        <h4 class="modal-title">Not currently available</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Modal body -->
+      <div class="modal-body">
+        The server is in maintenance status
+      </div>
+
+      <!-- Modal footer -->
+      <div class="modal-footer">
+        <button type="button" class="btn bg-pink hover2-pink text-white" data-bs-dismiss="modal">OK</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+  </div>
+  <!-- ///////////////////////////////////////////////      3        -->
+    <div class="d-flex justify-content-center align-items-center bg-body-tertiary-dark rounded" style="height: 100px;">
+    <h1 class="opacity-75">Search for a product in Homs</h1>
+  </div>
+  <div class="container-fluid bg-body-tertiary" style="height: 300px;">
+    <span class="d-inline-block pt-4 opacity-75 fs-2 me-2">Enter the product name</span><span class="text-pink fs-3"> Enter Here</span><br>
+
+
+<div class="mb-3">
+
+  <textarea class="form-control mt-4" id="exampleFormControlTextarea1" style="height: 125px;" placeholder="Order Now..." rows="3"></textarea>
+</div>
+
+      <!-- Button to Open the Modal -->
+<button type="button" class="btn bg-pink text-white hover2-pink" data-bs-toggle="modal" data-bs-target="#myModal">
+  Order now
+</button>
+
+<!-- The Modal -->
+<div class="modal fade" id="myModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <!-- Modal Header -->
+      <div class="modal-header">
+        <h4 class="modal-title">Not currently available</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Modal body -->
+      <div class="modal-body">
+        The server is in maintenance status
+      </div>
+
+      <!-- Modal footer -->
+      <div class="modal-footer">
+        <button type="button" class="btn bg-pink hover2-pink text-white" data-bs-dismiss="modal">OK</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+  </div>
+<hr>
+<div class="img-1"></div>
+<!-- //////////////////////////////////////////////////            after img -->
+    <div class="d-flex justify-content-center align-items-center bg-body-tertiary-dark rounded mt-5" style="height: 100px;">
+    <h1 class="opacity-75">Search for a product in Aleppo</h1>
+  </div>
+  <!-- /////////////////////////////////////////////////-->
+<div class="container mt-4">
+  <div class="row">
+    <div class="col-9 mx-auto col-md-4 mb-3 mb-md-0" style="position: relative;">
+      <div class="card custom-card shadow">
+        <img src="images/d5987d2f0bc7dc2602a76801bfc9c2485b1e156c.webp" class="card-img-top object-fit-contain" style="height:300px;">
+        <div class="card-body">
+          <h5 class="card-title fs-3 text-pink">Red lipstick</h5>
+          <p class="card-text">Red lipstick is a cosmetic product used to highlight the lips with a bold, vibrant color.</p>
+          <a href="#" class="btn bg-pink hover2-pink text-white col-12 col-xl-auto">Show</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-9 mx-auto col-md-4 mb-3 mb-md-0">
+      <div class="card custom-card shadow">
+        <img src="images/15067.jpeg" class="card-img-top object-fit-contain" style="height:300px;">
+        <div class="card-body">
+          <h5 class="card-title fs-3 text-pink">Pink lipstick</h5>
+          <p class="card-text">Pink lipstick is a cosmetic product used to highlight the lips with a bold, vibrant color.</p>
+          <a href="#" class="btn bg-pink hover2-pink text-white col-12 col-xl-auto">Show</a>
+        </div>
+      </div>
+    </div>
+        <div class="col-9 mx-auto col-md-4 mb-3 mb-md-0">
+      <div class="card custom-card shadow">
+        <img src="images/15063.jpeg.webp" class="card-img-top object-fit-contain"  style="height:309px;">
+        <div class="card-body">
+          <h5 class="card-title">Prown lipstick</h5>
+          <p class="card-text">Prown lipstick is a cosmetic product used to highlight the lips with a bold, vibrant color.</p>
+          <a href="#" class="btn bg-pink hover2-pink text-white col-12 col-xl-auto">Show</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container mt-4">
+  <div class="row">
+    <div class="col-9 mx-auto col-md-4 mb-3 mb-md-0">
+      <div class="card custom-card shadow">
+        <img src="images/d5987d2f0bc7dc2602a76801bfc9c2485b1e156c.webp" class="card-img-top object-fit-contain" style="height:300px;">
+        <div class="card-body">
+          <h5 class="card-title fs-3 text-pink">Red lipstick</h5>
+          <p class="card-text">Red lipstick is a cosmetic product used to highlight the lips with a bold, vibrant color.</p>
+          <a href="#" class="btn bg-pink hover2-pink text-white col-12 col-xl-auto">Show</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-9 mx-auto col-md-4 mb-3 mb-md-0">
+      <div class="card custom-card shadow">
+        <img src="images/15067.jpeg" class="card-img-top object-fit-contain" style="height:300px;">
+        <div class="card-body">
+          <h5 class="card-title fs-3 text-pink">Pink lipstick</h5>
+          <p class="card-text">Pink lipstick is a cosmetic product used to highlight the lips with a bold, vibrant color.</p>
+          <a href="#" class="btn bg-pink hover2-pink text-white col-12 col-xl-auto">Show</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-9 mx-auto col-md-4 mb-3 mb-md-0">
+      <div class="card custom-card shadow">
+        <img src="images/15063.jpeg.webp" class="card-img-top object-fit-contain"  style="height:309px;">
+        <div class="card-body">
+          <h5 class="card-title">Prown lipstick</h5>
+          <p class="card-text">Prown lipstick is a cosmetic product used to highlight the lips with a bold, vibrant color.</p>
+          <a href="#" class="btn bg-pink hover2-pink text-white col-12 col-xl-auto">Show</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container mt-4 mb-5">
+  <div class="row justify-content-center">
+    <div class="col-9 mx-auto col-md-4 mb-3 mb-md-0">
+      <div class="card custom-card shadow">
+        <img src="images/d5987d2f0bc7dc2602a76801bfc9c2485b1e156c.webp" class="card-img-top object-fit-contain" style="height:300px;">
+        <div class="card-body">
+          <h5 class="card-title fs-3 text-pink">Red lipstick</h5>
+          <p class="card-text">Red lipstick is a cosmetic product used to highlight the lips with a bold, vibrant color.</p>
+          <a href="#" class="btn bg-pink hover2-pink text-white col-12 col-xl-auto">Show</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-9 mx-auto col-md-4 mb-3 mb-md-0">
+      <div class="card custom-card shadow">
+        <img src="images/15067.jpeg" class="card-img-top object-fit-contain" style="height:300px;">
+        <div class="card-body">
+          <h5 class="card-title fs-3 text-pink">Pink lipstick</h5>
+          <p class="card-text">Pink lipstick is a cosmetic product used to highlight the lips with a bold, vibrant color.</p>
+          <a href="#" class="btn bg-pink hover2-pink text-white col-12 col-xl-auto">Show</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- ///////////////////////////////////////////////////////////////end card -->
+<div class="img-2"></div>   
+<hr>
+<!-- ///////////////////////////////////////////////////////////////after img -->
+    <div class="d-flex justify-content-center align-items-center bg-body-tertiary-dark rounded" style="height: 100px;">
+    <h1 class="opacity-75">Thanks For You</h1>
+  </div>
+  <!-- /////////////////////////////////////////////// -->
+<div class="container px-5 mt-5">
+            <div class="row justify-content-center g-5">
+                <div class="col-8 col-md-3">
+                    <div class="card bg-dark text-white card-scale" style="height: 250px;border-radius: 20px; transition: 0.5s;">
+                        <img src="images/89a4fe32e31f1e54ac41fb6f2b8abf3b.jpg" class="h-100" style="border-radius: 20px;">
+                        <div class="card-img-overlay" style="background-color: rgba(43, 43, 43, 0.6);border-radius: 20px;">
+                            <h5 class="card-title " style="font-size:15px;color: rgb(230, 230, 230)"><b><i>All Thanks
+                                        And Appreciation</i></b></h5>
+                            <p class="card-text" style="color: rgb(230, 230, 230)">🕔 April 15, 2025</p>
+                            <img src="images/ed11351911cd9d07073276d261bbb3d6.jpg" class="rounded-pill border border-2 border-white position-absolute" style="width: 70px; height: 90px; bottom: 55px; left: 20px; object-fit: cover;">
+                            <div style="position: absolute; bottom:3px; left: 20px;">
+                                <p class="mb-1 fw-semibold" style="font-size: 16px;">makeup. Eman</p>
+                                <p class="mb-0 fst-italic" style="font-size: 14px;">Design</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-8 col-md-3">
+                    <div class="card bg-dark text-white card-scale" style="height: 250px;border-radius: 20px; transition: 0.5s;">
+                        <img src="images/bd9fc6b17e41f5ff2847e9bf886d02ee.jpg" class="card-img h-100"style="border-radius: 20px;">
+                        <div class="card-img-overlay h-100" style="background-color: rgba(43, 43, 43, 0.664);border-radius: 20px;">
+                            <h5 class="card-title " style="font-size:15px;color: rgb(230, 230, 230)"><b><i>All Thanks
+                                        And
+                                        Appreciation</i></b></h5>
+                            <p class="card-text" style="color: rgb(230, 230, 230)">🕔 April 15, 2025</p>
+                            <img src="images/images.jpg" alt="..." class="rounded-pill border border-2 border-white position-absolute" style="width: 70px; height: 90px; bottom: 55px; left: 20px; object-fit: cover;">
+                            <div style="position: absolute; bottom: 3px; left: 20px;">
+                                <p class="mb-1 fw-semibold" style="font-size: 16px;">makeup. Masa</p>
+                                <p class="mb-0 fst-italic" style="font-size: 14px">Design</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-8 col-md-3">
+                    <div class="card bg-dark text-white card-scale" style="height: 250px;border-radius: 20px; transition: 0.5s;">
+                        <img src="images/ed11351911cd9d07073276d261bbb3d6.jpg" class="card-img h-100" style="border-radius: 20px;">
+                        <div class="card-img-overlay h-100" style="background-color: rgba(43, 43, 43, 0.664);border-radius: 20px;">
+                            <h5 class="card-title " style="font-size:15px;color: rgb(230, 230, 230)"><b><i>All Thanks
+                                        And
+                                        Appreciation</i></b></h5>
+                            <p class="card-text" style="color: rgb(230, 230, 230)">🕔 June 22, 2023</p>
+                            <img src="images/89a4fe32e31f1e54ac41fb6f2b8abf3b.jpg"class="rounded-pill border border-2 border-white position-absolute" style="width: 70px; height: 90px; bottom: 55px; left: 20px; object-fit: cover;">
+                            <div style="position: absolute; bottom: 3px; left: 20px;">
+                                <p class="mb-1 fw-semibold" style="font-size: 16px;">makeup. Mayyas</p>
+                                <p class="mb-0 fst-italic" style="font-size: 14px;">Design</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+                                         <!-- ////////////////////////////////// -->
+<h3 class="text-center text-pink" style="margin-top: 100px;"><b><i>Roj Store</i></b></h3>
+        <div class="container-md wider-container px-0 px-md-3" style="margin-top: 40px;">
+            <div class="card mb-3 w-100 px-2" style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150); overflow: hidden;">
+                <div class="row g-0 h-100">
+                    <div class="col-md-4 clip-slant order-1 order-md-2 d-none d-md-block">
+                        <div class="special-image special-image1 min-vh-25 h-100"></div>
+                    </div>
+                    <div class="col-md-4 order-1 order-md-2 d-md-none d-block clip-rect">
+                        <div class="special-image special-image1 "></div>
+                    </div>
+                    <div class="col-md-8 d-flex order-2 order-md-1">
+                        <div class="card-body my-auto">
+                            <h3 class="card-title text-pink fs-3"><b><i>Podcast Title</i></b></h3>
+                            <p class="card-text d-inline-block border-pink border-4 pb-2" style="font-size: 12px;">
+                                <b>Mon.May 25th 2020</b>
+                            </p>
+                            <p class="card-text fs-6 d-none d-md-block">
+                                In Our Kitchen, Passion Doesn’t Stop At Taste Alone; It Extends To Include Innovation
+                                And Renewal In
+                                Every Detail Of Our
+                                Dishes And Services. We Are Always Keen To Provide Everything New For Lovers Of
+                                Distinctive Taste,
+                                From Seasonal Dishes
+                                Made With The Finest Fresh Ingredients, To The Special Offers We Constantly Prepare For
+                                You To Enjoy
+                                A Unique And
+                                Unforgettable Experience. Follow Our News Section To Stay Up-To-Date On The Latest
+                                Updates, Whether
+                                It’s New Recipes,
+                                Special Events, Or Innovative Product Launches That Suit All Tastes. We Are Here To
+                                Share Our
+                                Passion For Food And
+                                Provide You With An Exceptional Experience With Every Visit And Every Dish.
+                            </p>
+                            <p class="card-text  d-md-none d-block" style="font-size: 13px;">
+                                In Our Kitchen, Passion Doesn’t Stop At Taste Alone; It Extends To Include Innovation
+                                And Renewal In
+                                Every Detail Of
+                                Our
+                                Dishes And Services. We Are Always Keen To Provide Everything New For Lovers Of
+                                Distinctive Taste,
+                                From Seasonal
+                                Dishes
+                                Made With The Finest Fresh Ingredients, To The Special Offers We Constantly Prepare For
+                                You To Enjoy
+                                A Unique And
+                                Unforgettable Experience. Follow Our News Section To Stay Up-To-Date On The Latest
+                                Updates, Whether
+                                It’s New Recipes,
+                                Special Events, Or Innovative Product Launches That Suit All Tastes. We Are Here To
+                                Share Our
+                                Passion For Food And
+                                Provide You With An Exceptional Experience With Every Visit And Every Dish.
+                            </p>
+                            <a href="#" class="btn bg-pink hover2-pink text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">🎙
+                                Podcast</a>
+                            <a href="#" class="btn bg-pink hover2-pink text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">🕔
+                                43 mins</a>
+                            <a href="#" class="btn bg-pink hover2-pink text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6">▶
+                                Play
+                                Episode</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-3 w-100 px-2 " style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);margin-top: 40px; overflow: hidden;">
+                <div class="row g-0 h-100">
+                    <div class="col-md-4  order-1 order-md-1 d-none d-md-block clip-slant2">
+                        <div class="special-image special-image2 min-vh-25 h-100"></div>
+                    </div>
+                    <div class="col-md-4 order-1 order-md-1 d-md-none d-block clip-rect">
+                        <div class="special-image special-image2 "></div>
+                    </div>
+                    <div class="col-md-8 d-flex order-2 order-md-1">
+                        <div class="card-body my-auto">
+                            <h3 class="card-title text-pink fs-3"><b><i>Podcast Title</i></b></h3>
+                            <p class="card-text border-pink d-inline-block border-4 pb-2" style="font-size: 12px;">
+                                <b>Mon.May 25th 2020</b>
+                            </p>
+                            <p class="card-text fs-6 d-none d-md-block">
+                                In Our Kitchen, Passion Doesn’t Stop At Taste Alone; It Extends To Include Innovation
+                                And Renewal In
+                                Every Detail Of Our
+                                Dishes And Services. We Are Always Keen To Provide Everything New For Lovers Of
+                                Distinctive Taste,
+                                From Seasonal Dishes
+                                Made With The Finest Fresh Ingredients, To The Special Offers We Constantly Prepare For
+                                You To Enjoy
+                                A Unique And
+                                Unforgettable Experience. Follow Our News Section To Stay Up-To-Date On The Latest
+                                Updates, Whether
+                                It’s New Recipes,
+                                Special Events, Or Innovative Product Launches That Suit All Tastes. We Are Here To
+                                Share Our
+                                Passion For Food And
+                                Provide You With An Exceptional Experience With Every Visit And Every Dish.
+                            </p>
+                            <p class="card-text  d-md-none d-block" style="font-size: 13px;">
+                                In Our Kitchen, Passion Doesn’t Stop At Taste Alone; It Extends To Include Innovation
+                                And Renewal In
+                                Every Detail Of
+                                Our
+                                Dishes And Services. We Are Always Keen To Provide Everything New For Lovers Of
+                                Distinctive Taste,
+                                From Seasonal
+                                Dishes
+                                Made With The Finest Fresh Ingredients, To The Special Offers We Constantly Prepare For
+                                You To Enjoy
+                                A Unique And
+                                Unforgettable Experience. Follow Our News Section To Stay Up-To-Date On The Latest
+                                Updates, Whether
+                                It’s New Recipes,
+                                Special Events, Or Innovative Product Launches That Suit All Tastes. We Are Here To
+                                Share Our
+                                Passion For Food And
+                                Provide You With An Exceptional Experience With Every Visit And Every Dish.
+                            </p>
+                            <a href="#" class="btn bg-pink hover2-pink text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">🎙
+                                Podcast</a>
+                            <a href="#" class="btn bg-pink hover2-pink text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">🕔
+                                43
+                                mins</a>
+                            <a href="#" class="btn bg-pink hover2-pink text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6">▶
+                                Play
+                                Episode</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-3 w-100 px-2" style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150); overflow: hidden;">
+                <div class="row g-0 h-100">
+                    <div class="col-md-4 clip-slant order-1 order-md-2 d-none d-md-block">
+                        <div class="special-image special-image3 min-vh-25 h-100"></div>
+                    </div>
+                    <div class="col-md-4 order-1 order-md-2 d-md-none d-block clip-rect">
+                        <div class="special-image special-image3 "></div>
+                    </div>
+                    <div class="col-md-8 d-flex order-2 order-md-1">
+                        <div class="card-body my-auto">
+                            <h3 class="card-title text-pink fs-3"><b><i>Podcast Title</i></b></h3>
+                            <p class="card-text border-pink d-inline-block border-4 pb-2" style="font-size: 12px;">
+                                <b>Mon.May 25th 2020</b>
+                            </p>
+                            <p class="card-text fs-6 d-none d-md-block">
+                                In Our Kitchen, Passion Doesn’t Stop At Taste Alone; It Extends To Include Innovation
+                                And Renewal In
+                                Every Detail Of Our
+                                Dishes And Services. We Are Always Keen To Provide Everything New For Lovers Of
+                                Distinctive Taste,
+                                From Seasonal Dishes
+                                Made With The Finest Fresh Ingredients, To The Special Offers We Constantly Prepare For
+                                You To Enjoy
+                                A Unique And
+                                Unforgettable Experience. Follow Our News Section To Stay Up-To-Date On The Latest
+                                Updates, Whether
+                                It’s New Recipes,
+                                Special Events, Or Innovative Product Launches That Suit All Tastes. We Are Here To
+                                Share Our
+                                Passion For Food And
+                                Provide You With An Exceptional Experience With Every Visit And Every Dish.
+                            </p>
+                            <p class="card-text  d-md-none d-block" style="font-size: 13px;">
+                                In Our Kitchen, Passion Doesn’t Stop At Taste Alone; It Extends To Include Innovation
+                                And Renewal In
+                                Every Detail Of
+                                Our
+                                Dishes And Services. We Are Always Keen To Provide Everything New For Lovers Of
+                                Distinctive Taste,
+                                From Seasonal
+                                Dishes
+                                Made With The Finest Fresh Ingredients, To The Special Offers We Constantly Prepare For
+                                You To Enjoy
+                                A Unique And
+                                Unforgettable Experience. Follow Our News Section To Stay Up-To-Date On The Latest
+                                Updates, Whether
+                                It’s New Recipes,
+                                Special Events, Or Innovative Product Launches That Suit All Tastes. We Are Here To
+                                Share Our
+                                Passion For Food And
+                                Provide You With An Exceptional Experience With Every Visit And Every Dish.
+                            </p>
+                            <a href="#" class="btn bg-pink hover2-pink text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">🎙
+                                Podcast</a>
+                            <a href="#" class="btn bg-pink hover2-pink text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">🕔
+                                43 mins</a>
+                            <a href="#" class="btn bg-pink hover2-pink text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6">▶
+                                Play
+                                Episode</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        <div class="card mb-3 w-100 px-2 " style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);margin-top: 40px; overflow: hidden;">
+            <div class="row g-0 h-100">
+                <div class="col-md-4  order-1 order-md-1 d-none d-md-block clip-slant2">
+                    <div class="special-image special-image4 min-vh-25 h-100"></div>
+                </div>
+                <div class="col-md-4 order-1 order-md-1 d-md-none d-block clip-rect">
+                    <div class="special-image special-image4"></div>
+                </div>
+                <div class="col-md-8 d-flex order-2 order-md-1">
+                    <div class="card-body my-auto">
+                        <h3 class="card-title text-pink fs-3"><b><i>Podcast Title</i></b></h3>
+                        <p class="card-text border-pink d-inline-block border-4 pb-2" style="font-size: 12px;">
+                            <b>Mon.May 25th 2020</b>
+                        </p>
+                        <p class="card-text fs-6 d-none d-md-block">
+                            In Our Kitchen, Passion Doesn’t Stop At Taste Alone; It Extends To Include Innovation
+                            And Renewal In
+                            Every Detail Of Our
+                            Dishes And Services. We Are Always Keen To Provide Everything New For Lovers Of
+                            Distinctive Taste,
+                            From Seasonal Dishes
+                            Made With The Finest Fresh Ingredients, To The Special Offers We Constantly Prepare For
+                            You To Enjoy
+                            A Unique And
+                            Unforgettable Experience. Follow Our News Section To Stay Up-To-Date On The Latest
+                            Updates, Whether
+                            It’s New Recipes,
+                            Special Events, Or Innovative Product Launches That Suit All Tastes. We Are Here To
+                            Share Our
+                            Passion For Food And
+                            Provide You With An Exceptional Experience With Every Visit And Every Dish.
+                        </p>
+                        <p class="card-text  d-md-none d-block" style="font-size: 13px;">
+                            In Our Kitchen, Passion Doesn’t Stop At Taste Alone; It Extends To Include Innovation
+                            And Renewal In
+                            Every Detail Of
+                            Our
+                            Dishes And Services. We Are Always Keen To Provide Everything New For Lovers Of
+                            Distinctive Taste,
+                            From Seasonal
+                            Dishes
+                            Made With The Finest Fresh Ingredients, To The Special Offers We Constantly Prepare For
+                            You To Enjoy
+                            A Unique And
+                            Unforgettable Experience. Follow Our News Section To Stay Up-To-Date On The Latest
+                            Updates, Whether
+                            It’s New Recipes,
+                            Special Events, Or Innovative Product Launches That Suit All Tastes. We Are Here To
+                            Share Our
+                            Passion For Food And
+                            Provide You With An Exceptional Experience With Every Visit And Every Dish.
+                        </p>
+                        <a href="#" class="btn bg-pink hover2-pink text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">🎙
+                            Podcast</a>
+                        <a href="#" class="btn bg-pink hover2-pink text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6">🕔
+                            43
+                            mins</a>
+                        <a href="#" class="btn bg-pink hover2-pink text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6">▶
+                            Play
+                            Episode</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+
+        <section>
+        <div class="container w-75" style="margin-top: 100px;">
+            <div class="row justify-content-center">
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+                    <div class="card border-secondary card-2" style="width: 10rem;box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);height: 180px; transition: 0.5s;">
+                        <div class="card-body text-center">
+                            <h4 class="card-title fs-6" style="color:slategray ;"><b><i>Subscribe Now</i></b></h4>
+                            <img src="images/png-transparent-whatsapp-logo-whatsapp-logo-social-media-social-media-logo-communication-3d-icon-thumbnail.png" alt="" class="img-fluid " style="margin-top: 11px; width: 70px; height: 70px;"><br>
+                            <a href="#" class="d-inline-block text-pink " style="margin-top: 11px;">Go To Link</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+                    <div class="card border-secondary  card-2" style="width: 10rem; box-shadow: 7px 7px 10px 3px rgb(150, 150, 150); height: 180px; transition: 0.5s;">
+                        <div class="card-body text-center">
+                            <h4 class="card-title fs-6" style="color: slategray;">
+                                <b><i>Subscribe Now</i></b>
+                            </h4>
+                            <img src="images/png-transparent-instagram-logo-instagram-logo-social-media-social-media-logo-communication-3d-icon-thumbnail.png" alt="" class="img-fluid d-block mx-auto " style="width:70px; height: 70px;margin-top: 16px; ">
+                            <a href="#" class="d-inline-block mt-3 text-pink">Go To Link</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+                    <div class="card border-secondary  card-2" style="width: 10rem; box-shadow: 7px 7px 10px 3px rgb(150, 150, 150); height: 180px; transition: 0.5s;">
+                        <div class="card-body text-center">
+                            <h4 class="card-title fs-6" style="color: slategray;">
+                                <b><i>Subscribe Now</i></b>
+                            </h4>
+                            <img src="images/png-transparent-telegrame-logo-telegrame-logo-social-media-social-media-logo-communication-3d-icon-thumbnail.png" alt="" class="img-fluid d-block mx-auto " style="width: 70px; height: 70px;margin-top: 16px; ">
+                            <a href="#" class="d-inline-block mt-3 text-pink">Go To Link</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+                    <div class="card border-secondary  card-2" style="width: 10rem; box-shadow: 7px 7px 10px 3px rgb(150, 150, 150); height: 180px; transition: 0.5s;">
+                        <div class="card-body text-center">
+                            <h4 class="card-title fs-6" style="color: slategray;">
+                                <b><i>Subscribe Now</i></b>
+                            </h4>
+                            <img src="images/png-transparent-linkedin-logo-linkedin-logo-social-media-social-media-logo-communication-3d-icon-thumbnail.png" alt="" class="img-fluid d-block mx-auto " style="width: 70px; height: 70px;margin-top: 16px; ">
+                            <a href="#" class="d-inline-block mt-3 text-pink">Go To Link</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container-fluid" style="margin-top: 100px; background-color: rgb(106, 117, 130);">
+            <br>
+            <hr>
+            <div class="container py-3 d-none d-sm-block">
+                <div class="row text-center align-items-center mb-2">
+                    <div class="col-sm-4">
+                        <img  src="images/1450-202201201414102252.jpg" alt="" style="width:100px;height:100px;">
+                        <div class="fs-5" style="color:rgb(219, 231, 243); margin-top:10px;">
+                            <b><i>Good Company</i></b>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <img class="img-fluid" src="images/pngtree-pink-makeup-product-png-image_12283345.png" alt="" style="width:100px;height:100px;">
+                        <div class="fs-5" style="color:rgb(219, 231, 243); margin-top:10px;">
+                            <b><i>Important Links</i></b>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <img src="images/71lAj8SvVrL._AC_UF1000,1000_QL80_.jpg" alt="" style="width:100px;height:100px;">
+                        <div class="fs-5" style="color:rgb(219, 231, 243); margin-top:10px;">
+                            <b><i>Vision</i></b>
+                        </div>
+                    </div>
+                </div>
+                <hr style="border-color:#5a6670; margin: 8px 0;">
+                <div class="row text-center mt-2">
+                    <div class="col-sm-4">
+                        <p style="color:rgb(219, 231, 243); margin:2px 0;">Tel: 000-000-000</p>
+                        <p style="color:rgb(219, 231, 243); margin:2px 0;">Address: SYRIA</p>
+                        <p style="color:rgb(219, 231, 243); margin:2px 0;">Fax: 000-000-000</p>
+                    </div>
+                    <div class="col-sm-4">
+                        <p style="color:rgb(219, 231, 243); margin:2px 0;">Visit Us</p>
+                        <p style="color:rgb(219, 231, 243); margin:2px 0;">Take A Look</p>
+                        <p style="color:rgb(219, 231, 243); margin:2px 0;">Your Health Is More Important</p>
+                    </div>
+                    <div class="col-sm-4">
+                        <p style="color:rgb(219, 231, 243); margin:2px 0;">Services For All</p>
+                        <p style="color:rgb(219, 231, 243); margin:2px 0;">Provide Best Services</p>
+                        <p style="color:rgb(219, 231, 243); margin:2px 0;">You Will Be Better Than Before</p>
+                    </div>
+                </div>
+            </div>
+            <div class="container py-4 d-block d-sm-none">
+                <div class="row text-center mb-3">
+                    <div class="col-12">
+                        <img src="images/1450-202201201414102252.jpg" alt="" style="width:100px;height:100px;">
+                        <div class="fs-5" style="color:rgb(219, 231, 243); margin-top:10px;">
+                            <b><i>Good Company</i></b>
+                        </div>
+                        <p style="color:rgb(219, 231, 243); margin-top:8px;">Tel: 000-000-000</p>
+                        <p style="color:rgb(219, 231, 243);">Address: EGYPT</p>
+                        <p style="color:rgb(219, 231, 243);">Fax: 000-000-000</p>
+                        <hr style="border-color:#5a6670;">
+                    </div>
+                </div>
+                <div class="row text-center mb-3">
+                    <div class="col-12">
+                        <img src="images/pngtree-pink-makeup-product-png-image_12283345.png" alt="" style="width:100px;height:100px;">
+                        <div class="fs-5" style="color:rgb(219, 231, 243); margin-top:10px;">
+                            <b><i>Important Links</i></b>
+                        </div>
+                        <p style="color:rgb(219, 231, 243); margin-top:8px;">Visit Us</p>
+                        <p style="color:rgb(219, 231, 243);">Take A Look</p>
+                        <p style="color:rgb(219, 231, 243);">Your Health Is More Important</p>
+                        <hr style="border-color:#5a6670;">
+                    </div>
+                </div>
+                <div class="row text-center mb-3">
+                    <div class="col-12">
+                        <img src="images/71lAj8SvVrL._AC_UF1000,1000_QL80_.jpg" alt="" style="width:100px;height:100px;">
+                        <div class="fs-5" style="color:rgb(219, 231, 243); margin-top:10px;">
+                            <b><i>Vision</i></b>
+                        </div>
+                        <p style="color:rgb(219, 231, 243); margin-top:8px;">Services For All</p>
+                        <p style="color:rgb(219, 231, 243);">Provide Best Services</p>
+                        <p style="color:rgb(219, 231, 243);">You Will Be Better Than Before</p>
+                    </div>
+                </div>
+            </div>
+            <hr style="margin:10px 0;">
+            <h5 class="text-center text-pink" style="margin: 0;">
+                <b>© 2026 FoodExpress. All Rights Reserved. Designed By Eng/ Hasan Khatib</b>
+            </h5><br>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
